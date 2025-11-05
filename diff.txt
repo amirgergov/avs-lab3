@@ -1,0 +1,9 @@
+diff --git a/config.txt b/config.txt
+index 32687a3..1f50e92 100644
+--- a/config.txt
++++ b/config.txt
+@@ -7,3 +7,4 @@
+ колок
+ колок
+ не колок
++колок
